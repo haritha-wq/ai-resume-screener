@@ -1,6 +1,6 @@
 # 🤖 AI Resume Screener
 
-A powerful, browser-based AI resume screening tool that analyses, ranks, and scores candidates against job requirements — powered by **Claude AI (Anthropic)**.
+A powerful, browser-based AI resume screening tool that analyses, ranks, and scores candidates against job requirements 
 
 ![AI Resume Screener](https://img.shields.io/badge/Powered%20by-Claude%20AI-6c63ff?style=flat-square)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
