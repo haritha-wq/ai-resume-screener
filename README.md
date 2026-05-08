@@ -42,7 +42,7 @@ Then visit `http://localhost:8080`
 
 ## 🔑 API Key Setup
 
-This app calls the **Anthropic Claude API** directly from the browser.
+
 
 1. Get your API key from [console.anthropic.com](https://console.anthropic.com)
 2. Open `app.js` and replace the API URL section, or set up a simple proxy server to keep your key secure.
@@ -87,4 +87,4 @@ MIT — free to use, modify, and distribute.
 
 ---
 
-> Built with ❤️ using [Claude AI](https://anthropic.com) by Anthropic
+
